@@ -1,0 +1,6 @@
+{
+  "name": "British Register — Formal & Informal English",
+  "description": "Interactive educational platform for learning Formal and Informal British English with natural AI voices, conversations, listening practice, speaking studio, and quizzes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
